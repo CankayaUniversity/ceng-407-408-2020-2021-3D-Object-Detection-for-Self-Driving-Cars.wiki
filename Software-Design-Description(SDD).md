@@ -16,7 +16,7 @@
     * [2.3.3 Architecture Design](#233-architecture-design)
       * [2.3.3.1 Route Trajectory](#2331-route-trajectory)
       * [2.3.3.2 Identifying Objects](#2332-identifying-objects)
-* [4. References](#4-references)
+* [3. References](#3-references)
 <br>
 
 # 1. Introduction
@@ -131,7 +131,7 @@ The above class diagram shows the main architecture of the CNN with Faster R-CNN
 
 <b>Priority:</b> High
 
-# 4 References
+# 3. References
 
 * [1] "CankayaUniversity/ceng-407-408-2020-2021-3D-Object-Detection-for-Self-Driving-Cars", GitHub, 2020. . https://github.com/CankayaUniversity/ceng-407-408-2020-2021-3D-Object-Detection-for-Self-Driving-Cars
 * [2] https://medium.com/@aidlp20180201/building-your-own-object-detector-model-using-fasterrcnn-in-dlp-3e1bc5ada64b
