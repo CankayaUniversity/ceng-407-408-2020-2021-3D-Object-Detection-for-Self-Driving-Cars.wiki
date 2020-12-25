@@ -111,7 +111,7 @@ The above class diagram shows the main architecture of the CNN with Faster R-CNN
 * Some of the captured images could be noisy due to bad weather conditions.
 * The lack of light in the environment. The photos to be taken from the camera can only show objects illuminated by the light from the car headlight and cannot detect other objects.
 
-<b>Post Conditions:</b> User must tell destination location information.
+<b>Post Conditions:</b> Camera and the LIDAR need to work well.
 
 <b>Priority:</b> Medium
 
