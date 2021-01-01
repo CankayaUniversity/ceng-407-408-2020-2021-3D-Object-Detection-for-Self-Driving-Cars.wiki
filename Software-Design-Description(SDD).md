@@ -1,4 +1,4 @@
-| Furkan Han KEÇELİ, Burak ÇOLAKOĞLU <br> Department of Computer Engineering, Cankaya University Dec 25, 2020 <br> Version 1.0 |
+| Furkan Han KEÇELİ, Burak ÇOLAKOĞLU <br> Department of Computer Engineering, Cankaya University Dec 25, 2020 <br> Version 1.1 |
 | --- |
 ## Table of Contents <br/>
 * [1. Introduction](#1-introduction)
@@ -12,10 +12,12 @@
   * [2.2 Technologies Used](#22-technologies-used)
   * [2.3 Architecture Design](#23-architecture-design)
     * [2.3.1 Activity Diagram](#231-activity-diagram)
-    * [2.3.2 Class Diagram](#232-class-diagram)
+    * [2.3.2 Dataflow Diagram](#232-dataflow-diagram)
     * [2.3.3 Architecture Design](#233-architecture-design)
       * [2.3.3.1 Route Trajectory](#2331-route-trajectory)
       * [2.3.3.2 Identifying Objects](#2332-identifying-objects)
+   * [2.4 Dataset](#24-dataset)
+     * [2.4.1 File Formats](#241-file-formats)
 * [3. References](#3-references)
 <br>
 
@@ -37,8 +39,7 @@ In this project, we aim to develop an object detection algorithm in various obje
 | Term  | Definition |
 | ------------- | ------------- |
 | Self-Driving Car  | A full autonomous car that doesn’t need a driver assistance. |
-| SDD  |  
-The report that provides an overview of system's design.  |
+| SDD  |  The report that provides an overview of system's design.  |
 | DL | Deep Learning   |
 | CNN | Convolutional Neural Network, that applied to analyze visual imagery with the way of Deep Neural Network.  |
 | Deep Neural Network  | A neural network built to simulate the activity of the human brain. A Deep Neural Network is a neural network with more than two layers.  |
@@ -47,6 +48,7 @@ The report that provides an overview of system's design.  |
 | GCP  | Google Cloud Platform  |
 | VPN  | Virtual Private Network  |
 | GPU  | Graphics Processing Unit  |
+| BEV  | Bird Eye View  |
 
 ## 1.4 Overview
  
@@ -87,16 +89,24 @@ Figure 1. Activity diagram. </br>
 
 In the activity diagram above, the object recognition process in autonomous vehicles is shown in a simple way. The important step here is the function marked in red. Correct perception of the relevant object is one of the main objectives of this project. Examples of relevant objects are pedestrians, bicycles, parked vehicles and moving vehicles.
 
-### 2.3.2 Class Diagram
+<p align="left">
+  <img width="431" height="800" src="https://user-images.githubusercontent.com/31503875/103443609-16f3ef00-4c72-11eb-8696-eace9da20480.png"><br>
+Figure 2. Activity diagram. </br>
+</p>
+<br></br>
+
+Inside the object detection part in Figure 1, we apply the flowchart steps in Figure 2 above. In this flowchart after we take the input image we make a bound box prediction on the picture if the Objectness score is less than 0.5 we ignore the bounding boxes. If objectness score is more than 0.5 then we identify the class confidence then we apply the non-maximum suppression and finally we bound the boxes with object detection. So our relevant objects like pedestrians, bicycles, parking vehicles and moving vehicles will be bound boxed.
+
+### 2.3.2 Dataflow Diagram
 <br></br>
 
 <p align="left">
   <img width="431" height="800" src="https://user-images.githubusercontent.com/41232184/103142479-a9e1d600-4714-11eb-800e-a74ccf7d1bbe.jpeg"><br>
-Figure 2. Class diagram. </br>
+Figure 3. Dataflow diagram. </br>
 </p>
 <br></br>
 
-The above class diagram shows the main architecture of the CNN with Faster R-CNN backend. Blue box represents CNN based networks like ResNets, VGG16 etc. Red box represent adjustment of the regions and boxes into objects. Green box represents decision making which generates class labels and bounding box coordinates.
+The above class diagram shows the main architecture of the CNN with Faster R-CNN backend. Blue box represents CNN based networks like ResNets, VGG16 etc. Red box represent adjustment of the regions and boxes into objects. Green box represents decision making which generates class labels and bounding box coordinates. The blue part of the diagram shows how we compute the image Feature Map with Based Networks (Typically on ImageNet) like Pretrained VGG16, ResNets, ZF, etc. Then we move to the redbox which includes the Region Proposal Network which we can call RPN. RPN is a separate network that runs on Feature Maps which came from the Pretrained Network. Region Proposal Network ranks anchors (anchors are fixed-size rectangles or boxes) and proposes those region boxes that most likely contain objects. After that to create bound boxes we fed these Regions of Interests into a layer in ROI Pooling. ROI Pooling layer generates vectors with fixed size from Feature Maps. Then we start to create bound boxes on the green side of the diagram.
 
 ### 2.3.3 Architecture Design
 
@@ -131,6 +141,16 @@ The above class diagram shows the main architecture of the CNN with Faster R-CNN
 
 <b>Priority:</b> High
 
+## 2.4 Dataset
+
+The Lyft data set contains a total of 85GB of data. These data were split between test and training sets. This dataset gave us data from test vehicles taken with cameras and a 3-Dimensional point cloud. These data were taken from 10 vehicles. Each of these vehicles had seven fixed cameras and one LIDAR detector on the roof. There were also 2 more small detectors under each vehicle's headlights. These vehicles traveled around Palo Alto, California, taking photos, creating this 85GB data set. Within this dataset, there are 55,000 human-tagged 3D relevant objects. Examples of these relevant objects are pedestrians, bicycles, parked vehicles and moving vehicles. 
+
+### 2.4.1 File Formats
+
+Picture formats are .jpeg files that are a commonly used method of lossy compression for digital images. 
+LIDAR formats are .bin files that contain a series of spatial x spatial x time cubes for each pulse with some platform ephemeris data mixed in. 
+
+
 # 3. References
 
 * [1] "CankayaUniversity/ceng-407-408-2020-2021-3D-Object-Detection-for-Self-Driving-Cars", GitHub, 2020. . https://github.com/CankayaUniversity/ceng-407-408-2020-2021-3D-Object-Detection-for-Self-Driving-Cars
@@ -139,3 +159,4 @@ The above class diagram shows the main architecture of the CNN with Faster R-CNN
 * [4] Arnold, E., Al-Jarrah, O. Y., Dianati, M., Fallah, S., Oxtoby, D., & Mouzakitis, A. (2019). A survey on 3d object detection methods for autonomous driving applications. IEEE Transactions on Intelligent Transportation Systems, 20(10), 3782-3795.
 * [5] https://pythonawesome.com/stereo-r-cnn-based-3d-object-detection-for-autonomous-driving/
 * [6] https://www.kaggle.com/c/3d-object-detection-for-autonomous-vehicles/
+* [7] https://towardsdatascience.com/3d-object-detection-for-autonomous-vehicles-b5f480e40856
