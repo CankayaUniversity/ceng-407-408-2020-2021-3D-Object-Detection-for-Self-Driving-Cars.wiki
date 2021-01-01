@@ -82,7 +82,7 @@ Object detection is very vital in self-driving cars. A small mistake in object d
 <br></br>
 
 <p align="left">
-  <img width="431" height="800" src="https://user-images.githubusercontent.com/41232184/103142249-3ab6b280-4711-11eb-97a4-476b023bb41d.jpeg"><br>
+  <img width="331" height="800" src="https://user-images.githubusercontent.com/31503875/103443775-756d9d00-4c73-11eb-96bf-521002d80cd2.png"><br>
 Figure 1. Activity diagram. </br>
 </p>
 <br></br>
@@ -90,7 +90,7 @@ Figure 1. Activity diagram. </br>
 In the activity diagram above, the object recognition process in autonomous vehicles is shown in a simple way. The important step here is the function marked in red. Correct perception of the relevant object is one of the main objectives of this project. Examples of relevant objects are pedestrians, bicycles, parked vehicles and moving vehicles.
 
 <p align="left">
-  <img width="431" height="800" src="https://user-images.githubusercontent.com/31503875/103443609-16f3ef00-4c72-11eb-8696-eace9da20480.png"><br>
+  <img width="331" height="800" src="https://user-images.githubusercontent.com/31503875/103443609-16f3ef00-4c72-11eb-8696-eace9da20480.png"><br>
 Figure 2. Activity diagram. </br>
 </p>
 <br></br>
@@ -150,6 +150,21 @@ The Lyft data set contains a total of 85GB of data. These data were split betwee
 Picture formats are .jpeg files that are a commonly used method of lossy compression for digital images. 
 LIDAR formats are .bin files that contain a series of spatial x spatial x time cubes for each pulse with some platform ephemeris data mixed in. 
 
+<br></br>
+
+<p align="center">
+  <img width="800" height="431" src="https://user-images.githubusercontent.com/31503875/103443875-10ff0d80-4c74-11eb-85da-8efea8c11e79.jpeg"><br>
+Figure 4. Rendered image of environment. </br>
+</p>
+<br></br>
+
+<br></br>
+
+<p align="center">
+  <img width="800" height="431" src="https://user-images.githubusercontent.com/31503875/103443877-13616780-4c74-11eb-9d0c-69bc49d3e90f.jpeg"><br>
+Figure 5. LIDAR points that transformed into the BEV. </br>
+</p>
+<br></br>
 
 # 3. References
 
