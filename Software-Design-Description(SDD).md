@@ -87,7 +87,7 @@ Figure 1. Activity diagram. </br>
 </p>
 <br></br>
 
-In the activity diagram above, the object recognition process in autonomous vehicles is shown in a simple way. The important step here is the function marked in red. Correct perception of the relevant object is one of the main objectives of this project. Examples of relevant objects are pedestrians, bicycles, parked vehicles and moving vehicles.
+In the activity diagram above, the object recognition process in autonomous vehicles is shown in a simple way. The important step here is the function marked in red. Correct perception of the relevant object is one of the main objectives of this project. Examples of relevant objects are pedestrians, bicycles, parked vehicles and moving vehicles. After receiving the data from the Lyft dataset, we divide the data we receive from the cameras and sensors into frames, take one of these frames and perform an object detection algorithm on that frame. If our object detection algorithm detects any relevant object, we come to the part where the tool will choose what to do with that relevant object. If our object detection algorithm does not detect any relevant objects, we continue with the other frames.
 
 <p align="left">
   <img width="331" height="800" src="https://user-images.githubusercontent.com/31503875/103443609-16f3ef00-4c72-11eb-8696-eace9da20480.png"><br>
