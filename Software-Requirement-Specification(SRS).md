@@ -1,4 +1,4 @@
-| Furkan Han KEÇELİ, Burak ÇOLAKOĞLU <br> Department of Computer Engineering, Cankaya University Dec 04, 2020 <br> Version 1.0 |
+| Furkan Han KEÇELİ, Burak ÇOLAKOĞLU <br> Department of Computer Engineering, Cankaya University Dec 04, 2020 <br> Version 1.1 |
 | --- |
 ## Table of Contents <br/>
 * [1. Introduction](#1-introduction)
@@ -26,6 +26,10 @@
     * [3.1.3 Software Interfaces](#313-software-interfaces)
     * [3.1.4 Communication Interfaces](#314-Communication-interfaces)
   * [3.2 Functional Requirements](#32-functional-requirements)
+    * [3.2.1 Get Semantic Map](#321-get-semantic-map)
+    * [3.2.2 Exploratory Data Analysis](#322-exploratory-data-analysis)
+    * [3.2.3 Build Model](#323-build-model)
+    * [3.2.4 Evaluation](#324-evaluation)
   * [3.3 Performance Requirements](#33-performance-requirements)
     * [3.3.1 Response Time](#331-response-time)
     * [3.3.2 Error Handling](#332-error-handling)
@@ -171,6 +175,22 @@ There are no external communication interfaces needed.
 The system will start immediately when the sequence of images or video data flows as input.
 
 System will be able to identify new unseen collected ego-vehicle data.
+
+### 3.2.1 Get Semantic Map
+
+LiDAR  data will be used for transformations. Since LiDAR is capable of scanning in a 3D environment, it is provide to create geometric maps. For the ego vehicle, LiDAR data will collect such information like road surface, environment feature etc.
+
+### 3.2.2 Exploratory Data Analysis
+
+EDA will be provided to understand the main aspects and characteristics by visualizing the dataset. It is also provided to detect outliers. So that, we will be able to ignore outlier and noise data.
+
+### 3.2.3 Build model
+
+Build model will be a function which will contain an algorithmic and architecture approach to the LiDAR and Camera captions after observing semantic map and EDA results. Prediction and training phases will be developed here.
+
+### 3.2.4 Evaluation
+
+The training and prediction result will be evaluated in this section. We will evaluate the outcome of the different gradient based optimizer algorithms by visualizing in 2D graph.
 
 ## 3.3 Performance Requirements
 
