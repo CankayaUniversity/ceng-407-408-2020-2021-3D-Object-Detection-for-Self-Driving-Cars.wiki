@@ -41,11 +41,11 @@
 
 # 1. Introduction
 
-Object detection is a one of the computer vision and image processing based technique that locate and identify objects in image or video data in its environment. Point cloud is a data point in 3D space. Each point has X, Y and Z coordinates. Identifying 3D objects by using LiDAR is challenging because of the complexity of the point clouds. 3D object detection methods provide in- depth information for autonomous driving tasks using LiDAR based and camera based approaches. This research project aims to challenge large-scale LiDAR and camera data, in order to fast and high accuracy perception of autonomous vehicles
+Object detection is one of the computer vision and image processing-based techniques that locates and identifies objects in image or video data in its environment. Point cloud is a data point in 3D space. Each point has X, Y, and Z coordinates. Identifying 3D objects by using LiDAR is challenging because of the complexity of the point clouds. 3D object detection methods provide in-depth information for autonomous driving tasks using LiDAR-based and camera-based approaches. This research project aims to challenge large-scale LiDAR and camera data, in order to fast and high accuracy perception of autonomous vehicles
 
 ## 1.1 Purpose
 
-The purpose of this document is to provide all software requirements for 3D Object Detection for Self-Driving cars research project. This documentation includes of the project requirements and Software Requirements Specification for 3D Object Detection task.    
+The purpose of this document is to provide all software requirements for the 3D Object Detection for Self-Driving cars research project. This documentation includes the project requirements and Software Requirements Specification for the 3D Object Detection task.    
 
 ## 1.2 Scope
 
@@ -72,15 +72,16 @@ We are expecting to identify the following objects during runtime:
 | GCP  | Google Cloud Platform  |
 | VPN  | Virtual Private Network  |
 | GPU  | Graphics Processing Unit  |
+| SDK  | Software Development Kit  |
 
 ## 1.4 Overview
  
 The documents are divided into 3 main chapters:
-* First chapter explains LiDAR, Camera, point cloud data and perception in the introduction level.
+* First chapter explains LiDAR, Camera, point cloud data, and perception in the introduction level.
 
-* Second chapter focused on Product perspective and function, User characteristic and operating environment of the system.
+* Second chapter focused on Product perspective and function, User characteristics,s and operating environment of the system.
  
-* Third chapter explains technical behavior of the hardware interface, functional requirements and software requirements. 
+* Third chapter explains technical behavior of the hardware interface, functional requirements, and software requirements. 
 
 
 ## 1.5 Reference
@@ -95,11 +96,11 @@ This chapter consists of the main aspect of Perception and Prediction of the Aut
 
 ### 2.1.1 System Interfaces
 
-This project will be modelling and preprocessed under Jupyter Notebook interface by using DL frameworks and processing libraries. Spark Computing Cluster lab or other cloud platforms such as AWS, GCP etc. will be used as a development environment.
+This project will be modeling and preprocessed under the Jupyter Lab/Notebook interface by using DL frameworks and processing libraries. Spark Computing Cluster lab or other cloud platforms such as AWS, GCP, etc. will be used as a development environment.
 
 ### 2.1.2 User Interfaces
 
-Since the project isn’t planning to put up an interface to the end-user, There will not be specific interfaces for users. 
+Since the project isn’t planning to put up an interface for the end-user, There will not be specific interfaces for users. 
 
 ### 2.1.3 Hardware Interfaces
 
@@ -107,11 +108,12 @@ For the training and preprocessed LiDAR and camera data in the server, cutting-e
 
 ### 2.1.4 Software Interfaces
 
-Python will be used as a main programming language in the development phase of the project.
+Python will be used as the main programming language in the development phase of the project.
+Lyft Dataset SDK which is based on a version of the nuScenes devkit will be used for data transformation and manipulation.
 
 ### 2.1.5 Communication Interfaces
 
-Since, we plan as a first option to work in Spark Computing Cluster lab, an active internet connection for both developers and server is needed. Communication will be provided via FortiClient VPN network application between our computers and cluster server. If we decide to work in online cloud platforms, we also need internet connection during the development.
+Since, we plan as a first option to work in Spark Computing Cluster lab, an active internet connection for both developers and server is needed. Communication will be provided via the FortiClient VPN network application between our computers and the cluster server. If we decide to work in online cloud platforms, we also need an internet connection during the development.
 
 ### 2.1.6 Memory Interfaces
 
@@ -121,7 +123,7 @@ One of the biggest constraints are computational power and memory constraint for
 
 * <b>Dynamic Object Detection:</b> The ego-vehicle system detects dynamic objects(on-road) while mobilizing on the highway and streets. Distinguishes type of the object such as 4 wheelers(cars, trucks) or 2 wheelers(motorbikes, bicycles) or pedestrians.
 
-* <b>Static Object Detection:</b> The ego-vehicle system detects static objects while mobilizing on the highway and streets. Distinguishes type of the object such as Road and Lane markings(on-road), Curbs(off-trafic), Traffic lights(off-road) and Road signs(off-road).
+* <b>Static Object Detection:</b> The ego-vehicle system detects static objects while mobilizing on the highway and streets. Distinguishes type of the object such as Road and Lane markings(on-road), Curbs(off-traffic), Traffic lights(off-road) and Road signs(off-road).
 
 ### 2.2.1 Memory Interfaces
 
@@ -132,9 +134,9 @@ One of the biggest constraints are computational power and memory constraint for
 
 ## 2.3 User Characteristics
 
-If a normal user wants to test its own sequence image or video data which contain dynamic or static traffic objects, can use Jupyter Notebook interface with necessary libraries and imports. 
+If a normal user wants to test its own sequence image or video data which contain dynamic or static traffic objects, can use the Jupyter Lab/Notebook interface with necessary libraries and imports. 
 
-Users can test unique data with our trained data file which doesn’t require to train again whole large-scale data. 
+Users can test unique data with our pre-trained data file which doesn’t require training again whole large-scale data. 
 
 ## 2.4 Constraints
 
@@ -156,15 +158,15 @@ There are no user interfaces since there will be no application or website to be
 
 ### 3.1.2 Hardware Interfaces
 
-Cutting-edge GPU is required if it will be developed in a local lab. Preferably, 5800+ cuda core GPU would be fine. 8000+ better.
+Cutting-edge GPU is required if it will be developed in a local lab. Preferably, 5800+ Cuda core GPU would be fine. 8000+ better.
 
 Since the dataset is more than 100 GB, preferably, 64 GB or more amount of RAM is needed.
 
-1 TB + of mass storage device is needed.
+1 TB + of the mass storage device is needed.
 
 ### 3.1.3 Software Interfaces
 
-Kaggle API will be used to download Lyft dataset. 
+Kaggle API will be used to download the Lyft dataset. 
 
 ### 3.1.4 Communication Interfaces
 
@@ -174,11 +176,11 @@ There are no external communication interfaces needed.
 
 The system will start immediately when the sequence of images or video data flows as input.
 
-System will be able to identify new unseen collected ego-vehicle data.
+The system will be able to identify new unseen collected ego-vehicle data.
 
 ### 3.2.1 Get Semantic Map
 
-LiDAR  data will be used for transformations. Since LiDAR is capable of scanning in a 3D environment, it is provide to create geometric maps. For the ego vehicle, LiDAR data will collect such information like road surface, environment feature etc.
+LiDAR data will be used for transformations. Since LiDAR is capable of scanning in a 3D environment, it is provided to create geometric maps. For the ego vehicle, LiDAR data will collect such information like road surface, environment feature, etc.
 
 ### 3.2.2 Exploratory Data Analysis
 
@@ -186,11 +188,11 @@ EDA will be provided to understand the main aspects and characteristics by visua
 
 ### 3.2.3 Build model
 
-Build model will be a function which will contain an algorithmic and architecture approach to the LiDAR and Camera captions after observing semantic map and EDA results. Prediction and training phases will be developed here.
+Build model will be a function that will contain an algorithmic and architecture approach to the LiDAR and Camera captions after observing semantic map and EDA results. Prediction and training phases will be developed here.
 
 ### 3.2.4 Evaluation
 
-The training and prediction result will be evaluated in this section. We will evaluate the outcome of the different gradient based optimizer algorithms by visualizing in 2D graph.
+The training and prediction result will be evaluated in this section. We will evaluate the outcome of the different gradient-based optimizer algorithms by visualizing them in the 2D graph.
 
 ## 3.3 Performance Requirements
 
