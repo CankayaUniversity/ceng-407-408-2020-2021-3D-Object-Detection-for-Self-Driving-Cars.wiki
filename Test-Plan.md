@@ -1,0 +1,97 @@
+| Furkan Han KEÇELİ, Burak ÇOLAKOĞLU <br> Department of Computer Engineering, Cankaya University Apr 16, 2021 <br> Version 1.0 |
+| --- |
+## Table of Contents <br/>
+* [1. Introduction](#1-introduction)
+  * [1.1 Version](#11-version)
+  * [1.2 Overview](#12-overview)
+  * [1.3 Scope](#13-scope)
+  * [1.4 Terminology](#14-terminology)
+* [2. Features To Be Tested](#2-features-to-be-tested)
+  * [2.1 Exploratory Data Analysis](#21-exploratory-data-analysis)
+  * [2.2 Data Transformation](#22-data-transformation)
+  * [2.3 Model Building](#23-model-building)
+  * [2.4 Evaluation](#24-evaluation)
+* [3. Features Not To Be Tested](#3-features-not-to-be-tested)
+* [4. Item Pass Fail Criteria](#4-item-pass-fail-criteria)
+  * [4.1 Exit Criteria](#41-exit-criteria)
+* [5. REFERENCES](#5-references)
+<be>
+
+# 1. Introduction
+## 1.1 Version
+<br>
+
+| Version No  | Description of Changes  | Date  |
+| ------------- | ------------- | ------------- |
+| 1.0  | First Version  | Apr 16, 2021 |
+
+## 1.2 Overview
+This document is the test plan for the 3D Object Detection in the self-driving cars project. In
+In this document we will test the functions and methods if they are working properly.
+Also, we will test the object detection if it's giving correct results or not.
+
+## 1.3 Scope
+This document encapsulates the test plan of the 3D Object detection in self-driving
+cars.
+
+## 1.4 Terminology
+
+<br>
+
+| Acronym  | Definition  |
+| ------------- | ------------- |
+| EDA  | Exploratory Data Analysis  |
+| EDA  | Data Transformation  |
+| CNN  | Convolutional Neural Network  |
+| LiDAR  | Light Detection and Ranging  |
+| U-NET  | Convolutional Network Architecture for fast and precise segmentation of images  |
+| Adam  | Adaptive Moment Estimation  |
+| RAdam  | Rectified Adam  |
+| IoU  | Intersection Over Union  |
+| mAP  | Mean Average Precision  |
+| BEV  | Bird Eye View  | 
+
+# 2. Features To Be Tested
+## 2.1 Exploratory Data Analysis
+We analyzed LiDAR cameras scanned objects x, y, and z coordinates via
+seaborn and matplotlib libraries and determined the scanning range of the
+
+LiDAR during the routing.
+We observed that most of the objects are automobiles. Seaborn’s distplot
+visualizing method also prove within a particular length, width, and height
+range.
+
+## 2.2 Data Transformation
+Affine transformation methods have been used in both 2D and 3D. In 2D
+data, we have used to bounding boxing target objects during the routing.
+In 3D, affine transformations are one of the stages for defining the
+certain positions of the objects. 3D point cloud provides accurate
+reflection and depth.
+
+## 2.3 Model Building
+U-Net and Voxelnet architectures with fully connected CNN used for
+semantic segmentation. The objects are predicted pixel by pixel and
+feeding to BEV. Morphological operations applied to fit boxes.
+Fast R-CNN mainly used for 2D modeling.
+
+## 2.4 Evaluation
+Thresholding and morphological operations are the steps for 
+evaluating with IoU and mAP. Monitoring loss function in each epoch
+with different optimization algorithms like Adam, RAdam will be
+considered.
+
+# 3. Features Not To Be Tested
+Since it is a research project, we will not go over the improving
+loading/reversing time and time complexity of the learning architectures,
+because of the limited deadline.
+
+# 4. Item Pass Fail Criteria
+## 4.1 Exit Criteria
+* 100% of the source code should be executed. 
+* %95 of the thresholding will be passed into semantic segmenting.
+* %95 of the IoU will pass into objects.
+
+# 5. REFERENCES
+* [1] https://github.com/CankayaUniversity/ceng-407-408-2020-2021-3D-Object-Detection-for-Self-Driving-Cars/wiki/Software-Requirement-Specification(SRS)
+* [2] https://github.com/CankayaUniversity/ceng-407-408-2020-2021-3D-Object-Detection-for-Self-Driving-Cars/wiki/Software-Design-Description(SDD)
+* [3] https://cengproject.cankaya.edu.tr/templates/
