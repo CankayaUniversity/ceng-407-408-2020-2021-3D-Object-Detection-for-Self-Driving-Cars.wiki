@@ -26,13 +26,12 @@
 | 1.0  | First Version  | Apr 16, 2021 |
 
 ## 1.2 Overview
-This document is the test plan for the 3D Object Detection in the self-driving cars project. In
-In this document we will test the functions and methods if they are working properly.
-Also, we will test the object detection if it's giving correct results or not.
+This document is the test plan for the 3D Object Detection for Self-Driving Cars project. In this document, we will test the functions and methods whether they are working properly or not.
+Also, we will test the object detection score if it's giving a high precision result or not.
 
 ## 1.3 Scope
-This document encapsulates the test plan of the 3D Object detection in self-driving
-cars.
+This document encapsulates the test plan of the 3D Object Detection for Self-Driving
+Cars.
 
 ## 1.4 Terminology
 
@@ -41,7 +40,7 @@ cars.
 | Acronym  | Definition  |
 | ------------- | ------------- |
 | EDA  | Exploratory Data Analysis  |
-| EDA  | Data Transformation  |
+| DT  | Data Transformation  |
 | CNN  | Convolutional Neural Network  |
 | LiDAR  | Light Detection and Ranging  |
 | U-NET  | Convolutional Network Architecture for fast and precise segmentation of images  |
