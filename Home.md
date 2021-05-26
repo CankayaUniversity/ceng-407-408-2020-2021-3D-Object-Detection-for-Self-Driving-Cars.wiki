@@ -10,3 +10,4 @@ Available Pages on wiki:
 - [Software Design Description(SDD)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-3D-Object-Detection-for-Self-Driving-Cars/wiki/Software-Design-Description(SDD))
 - [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-3D-Object-Detection-for-Self-Driving-Cars/wiki/Test-Plan)
 - [LFS(Large File Storage)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-3D-Object-Detection-for-Self-Driving-Cars/wiki/LFS(Large-File-Storage))
+- [Installation Guideline](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-3D-Object-Detection-for-Self-Driving-Cars/wiki/Installation-Guideline)
