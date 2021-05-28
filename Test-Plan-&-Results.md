@@ -12,9 +12,10 @@
   * [2.3 Model Building](#23-model-building)
   * [2.4 Evaluation](#24-evaluation)
 * [3. Features Not To Be Tested](#3-features-not-to-be-tested)
-* [4. Item Pass Fail Criteria](#4-item-pass-fail-criteria)
-  * [4.1 Exit Criteria](#41-exit-criteria)
-* [5. REFERENCES](#5-references)
+* [4. Test Results](#4-test-results)
+* [5. Item Pass Fail Criteria](#5-item-pass-fail-criteria)
+  * [5.1 Exit Criteria](#51-exit-criteria)
+* [6. REFERENCES](#6-references)
 <be>
 
 # 1. Introduction
@@ -72,8 +73,7 @@ feeding to BEV. Morphological operations applied to fit boxes.
 Fast R-CNN mainly used for 2D modeling.
 
 ## 2.4 Evaluation
-Thresholding and morphological operations are the steps for 
-evaluating with IoU and mAP. Monitoring loss function in each epoch
+Thresholding and morphological operations are the steps for evaluating with IoU and mAP. Monitoring loss function in each epoch
 with different optimization algorithms like Adam, RAdam will be
 considered.
 
@@ -85,8 +85,8 @@ because of the limited deadline.
 # 4. Test Results
 | Feature | Description | Date of Run | Result | Explanation |
 | ------- | ----------- | ----------- | ------ | ----------- |
-| 2.1 | Explorotary Data Analysis | 27.05.2021 | Pass | EDA is working on BEV |
-| 2.2 | Data Transformation | 27.05.2021 | Pass | Data Transformation runned on images |
+| 2.1 | Exploratory Data Analysis | 27.05.2021 | Pass | EDA has done on 2D/3D Data |
+| 2.2 | Data Transformation | 27.05.2021 | Pass | Data Transformation has implemented on 2D/3D Data|
 | 2.3 | Model Building| 27.05.2021 | Fail | In the working process |
 | 2.4 | Evaluation | - | Fail | Waiting for 2.3 |
 
