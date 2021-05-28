@@ -53,9 +53,7 @@ Cars.
 # 2. Features To Be Tested
 ## 2.1 Exploratory Data Analysis
 We analyzed LiDAR cameras scanned objects x, y, and z coordinates via
-seaborn and matplotlib libraries and determined the scanning range of the
-
-LiDAR during the routing.
+seaborn and matplotlib libraries and determined the scanning range of the LiDAR during the routing.
 We observed that most of the objects are automobiles. Seaborn’s distplot
 visualizing method also prove within a particular length, width, and height
 range.
@@ -84,13 +82,23 @@ Since it is a research project, we will not go over the improving
 loading/reversing time and time complexity of the learning architectures,
 because of the limited deadline.
 
-# 4. Item Pass Fail Criteria
-## 4.1 Exit Criteria
-* 100% of the source code should be executed. 
-* %95 of the thresholding will be passed into semantic segmenting.
-* %95 of the IoU will pass into objects.
+# 4. Test Results
+| Feature | Description | Date of Run | Result | Explanation |
+| ------- | ----------- | ----------- | ------ | ----------- |
+| 2.1 | Explorotary Data Analysis | 27.05.2021 | Pass | EDA is working on BEV |
+| 2.2 | Data Transformation | 27.05.2021 | Pass | Data Transformation runned on images |
+| 2.3 | Model Building| 27.05.2021 | Fail | In the working process |
+| 2.4 | Evaluation | - | Fail | Waiting for 2.3 |
 
-# 5. REFERENCES
+# 5. Item Pass Fail Criteria
+## 5.1 Exit Criteria
+| Criteria | Status |
+| -------- | ------ |
+| 100% of the source code should be executed. | Met |
+| %95 of the thresholding will be passed into semantic segmenting. | Met |
+| %95 of the IoU will pass into objects. | Met |
+
+# 6. REFERENCES
 * [1] https://github.com/CankayaUniversity/ceng-407-408-2020-2021-3D-Object-Detection-for-Self-Driving-Cars/wiki/Software-Requirement-Specification(SRS)
 * [2] https://github.com/CankayaUniversity/ceng-407-408-2020-2021-3D-Object-Detection-for-Self-Driving-Cars/wiki/Software-Design-Description(SDD)
 * [3] https://cengproject.cankaya.edu.tr/templates/
