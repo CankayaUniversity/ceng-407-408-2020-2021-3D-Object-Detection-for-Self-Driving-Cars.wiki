@@ -70,7 +70,7 @@
       * [4.3.1.1 User Interfaces](#4311-user-interfaces)
       * [4.3.1.2 Hardware Interfaces](#4312-hardware-interfaces)
       * [4.3.1.3 Software Interfaces](#4313-software-interfaces)
-      * [4.3.1.4 Communications Interfaces](#4314-communication-interfaces)
+      * [4.3.1.4 Communications Interfaces](#4314-communications-interfaces)
     * [4.3.2 Functional Requirements](#432-functional-requirements)
       * [4.3.2.1 Get Semantic Map](#4321-get-semantic-map)
       * [4.3.2.2 Exploratory Data Analysis](#4322-exploratory-data-analysis)
@@ -82,7 +82,7 @@
     * [4.3.6 Other Requirements](#436-other-requirements)
 * [5. Software Design Description](#5-software-design-description)
   * [5.1 Introduction](#51-introduction)
-    * [5.1.1 Purpose](#511-performance-requirements)
+    * [5.1.1 Purpose](#511-purpose)
     * [5.1.2 Project Scope](#512-project-scope)
     * [5.1.3 Glossary](#513-glossary)
     * [5.1.4 Overview](#514-overview)
@@ -99,6 +99,20 @@
     * [5.2.4 Dataset](#524-dataset)
       * [5.2.4.1 File Formats](#5241-file-formats)
 * [6. Test Plan and Result](#6-test-plan-and-result)
+  * [6.1 Introduction](#61-introduction)
+    * [6.1.1 Version](#611-version)
+    * [6.1.2 Overview](#612-overview)
+    * [6.1.3 Scope](#613-scope)
+    * [6.1.4 Terminology](#614-terminology)
+  * [6.2 Features To Be Tested](#62-features-to-be-tested)
+    * [6.2.1 Exploratory Data Analysis](#621-exploratory-data-analysis)
+    * [6.2.2 Data Transformation](#622-data-transformation)
+    * [6.2.3 Model Building](#623-model-building)
+    * [6.2.4 Evaluation](#624-evaluation)
+  * [6.3 Features Not To Be Tested](#63-features-not-to-be-tested)
+  * [6.4 Test Results](#64-test-results)
+  * [6.5 Item Pass Fail Criteria](#65-item-pass-fail-criteria)
+    * [6.5.1 Exit Criteria](#651-exit-criteria)
 * [7. Visualizing Predictions](#7-visualizing-predictions)
 * [8. Conclusions](#8-conclusions)
 * [9. Acknowledgment](#9-acknowledgment)
@@ -514,7 +528,7 @@ in milliseconds, it should give a message about the system identification condit
 It is assumed that the objects which occur frequently in the dataset, should be clearly identified
 in the environment of the ego vehicle.
 
-## 4.3 Requirements Specification
+## 4.3 Requirement Specification
 
 ### 4.3.1 External Interface Requirements
 
@@ -536,7 +550,7 @@ Kaggle API will be used to download the Lyft dataset.
 
 There are no external communication interfaces needed.
 
-### 4.3.2 Communications Interfaces
+### 4.3.2 Functional Requirements
 
 The system will start immediately when the sequence of images or video data flows as input.
 The system will be able to identify new unseen collected ego-vehicle data.
@@ -553,7 +567,7 @@ EDA will be provided to understand the main aspects and characteristics by visua
 dataset. It is also provided to detect outliers. So that, we will be able to ignore outlier and noise
 data.
 
-#### 4.3.2.3 Exploratory Data Analysis
+#### 4.3.2.3 Build Model
 
 Build model will be a function that will contain an algorithmic and architecture approach to
 the LiDAR and Camera captions after observing semantic map and EDA results. Prediction and
@@ -563,6 +577,8 @@ training phases will be developed here.
 
 The training and prediction result will be evaluated in this section. We will evaluate the
 the outcome of the different gradient-based optimizer algorithms by visualizing in the 2D graph.
+
+### 4.3.3 Performance Requirements
 
 | Performance Requirements  | Description |
 | ------------- | ------------- |
@@ -614,6 +630,8 @@ CNN and similar algorithms.
 
 In this project, we aim to develop an object detection algorithm in various objects such as
 pedestrians, bicycles, parked vehicles, and moving vehicles in the environment.
+
+### 5.1.3 Glossary
 
 | Term  | Definition |
 | ------------- | ------------- |
@@ -759,8 +777,99 @@ Figure 20. LIDAR points that transformed into the BEV. </br>
 
 # 6. Test Plan and Result
 
-TBA
-# 7. Visualizing Predictions
+## 6.1 Introduction
+
+## 6.1.1 Version
+
+<br>
+
+| Version No  | Description of Changes  | Date  |
+| ------------- | ------------- | ------------- |
+| 1.0  | First Version  | Apr 16, 2021 |
+
+### 6.1.2 Overview
+
+This document is the test plan for the 3D Object Detection for Self-Driving Cars project. In this document, we will test the functions and methods whether they are working properly or not.
+Also, we will test the object detection score if it's giving a high precision result or not.
+
+### 6.1.3 Scope
+
+This document encapsulates the test plan of the 3D Object Detection for Self-Driving
+Cars.
+
+### 6.1.4 Terminology 
+
+<br>
+
+| Acronym  | Definition  |
+| ------------- | ------------- |
+| EDA  | Exploratory Data Analysis  |
+| DT  | Data Transformation  |
+| CNN  | Convolutional Neural Network  |
+| LiDAR  | Light Detection and Ranging  |
+| U-NET  | Convolutional Network Architecture for fast and precise segmentation of images  |
+| Adam  | Adaptive Moment Estimation  |
+| RAdam  | Rectified Adam  |
+| IoU  | Intersection Over Union  |
+| mAP  | Mean Average Precision  |
+| BEV  | Bird Eye View  | 
+
+## 6.2 Features To Be Tested
+
+### 6.2.1 Exploratory Data Analysis
+
+We analyzed LiDAR cameras scanned objects x, y, and z coordinates via
+seaborn and matplotlib libraries and determined the scanning range of the LiDAR during the routing.
+We observed that most of the objects are automobiles. Seaborn’s distplot
+visualizing method also prove within a particular length, width, and height
+range.
+
+### 6.2.2 Data Transformation
+
+Affine transformation methods have been used in both 2D and 3D. In 2D
+data, we have used to bounding boxing target objects during the routing.
+In 3D, affine transformations are one of the stages for defining certain positions of the objects. 3D point cloud provides accurate
+reflection and depth.
+
+### 6.2.3 Model Building
+
+U-Net and Voxelnet architectures with fully connected CNN used for
+semantic segmentation. The objects are predicted pixel by pixel and
+feeding to BEV. Morphological operations applied to fit boxes.
+Fast R-CNN mainly used for 2D modeling.
+
+### 6.2.4 Evaluation
+
+Thresholding and morphological operations are the steps for evaluating with IoU and mAP. Monitoring loss function in each epoch
+with different optimization algorithms like Adam, RAdam will be
+considered.
+
+## 6.3 Features Not To Be Tested
+
+Since it is a research project, we will not go over the improving
+loading/reversing time and time complexity of the learning architectures,
+because of the limited deadline.
+
+## 6.4 Test Results
+
+| Feature | Description | Date of Run | Result | Explanation |
+| ------- | ----------- | ----------- | ------ | ----------- |
+| 2.1 | Exploratory Data Analysis | 27.05.2021 | Pass | EDA has done on 2D/3D Data |
+| 2.2 | Data Transformation | 27.05.2021 | Pass | Data Transformation has implemented on 2D/3D Data|
+| 2.3 | Model Building| 27.05.2021 | Pass | Model has been built |
+| 2.4 | Evaluation | - | Pass | Evaluation results passed into model |
+
+## 6.5 Item Pass Fail Criteria
+
+### 6.5.1 Exit Criteria 
+
+| Criteria | Status |
+| -------- | ------ |
+| 100% of the source code should be executed. | Met |
+| %95 of the thresholding will be passed into semantic segmenting. | Met |
+| %95 of the IoU will pass into objects. | Met |
+
+# 7. Visualizing EDA & Predictions
 TBA
 
 # 8. Conclusions
