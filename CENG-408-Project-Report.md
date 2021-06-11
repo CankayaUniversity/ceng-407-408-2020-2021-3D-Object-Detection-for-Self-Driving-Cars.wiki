@@ -113,10 +113,9 @@
   * [6.4 Test Results](#64-test-results)
   * [6.5 Item Pass Fail Criteria](#65-item-pass-fail-criteria)
     * [6.5.1 Exit Criteria](#651-exit-criteria)
-* [7. Visualizing Predictions](#7-visualizing-predictions)
-* [8. Conclusions](#8-conclusions)
-* [9. Acknowledgment](#9-acknowledgment)
-* [10. REFERENCES](#10-references)
+* [7. Conclusions](#7-conclusions)
+* [8. Acknowledgment](#8-acknowledgment)
+* [9. REFERENCES](#9-references)
 
 # Abstract
 
@@ -869,10 +868,7 @@ because of the limited deadline.
 | %95 of the thresholding will be passed into semantic segmenting. | Met |
 | %95 of the IoU will pass into objects. | Met |
 
-# 7. Visualizing EDA & Predictions
-TBA
-
-# 8. Conclusions
+# 7. Conclusions
 
 Before we started this project, we were both interested in data analysis, artificial intelligence,
 object detection machine learning, and deep learning. After we started this project, we conducted
@@ -896,12 +892,12 @@ To be successful in this project, we first tried to acquire the hardware we need
 way, we can test the effectiveness of the codes we write and measure their efficiency. Of course,
 we need to code with the most optimal algorithm to increase efficiency, accuracy, and speed.
 
-# 9. Acknowledgment
+# 8. Acknowledgment
 
 We are grateful to our advisors Roya Choupani and Faris Serdar Taşel for their advice and
 support in this project. We also thank Lyft for making this dataset public and available.
 
-# 10. References
+# 9. References
 
 [1] A Survey on 3D Object Detection Methods for Autonomous Driving Applications:
 <br>https://ieeexplore.ieee.org/document/8621614
