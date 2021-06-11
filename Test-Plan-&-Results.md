@@ -87,8 +87,8 @@ because of the limited deadline.
 | ------- | ----------- | ----------- | ------ | ----------- |
 | 2.1 | Exploratory Data Analysis | 27.05.2021 | Pass | EDA has done on 2D/3D Data |
 | 2.2 | Data Transformation | 27.05.2021 | Pass | Data Transformation has implemented on 2D/3D Data|
-| 2.3 | Model Building| 27.05.2021 | Fail | In the working process |
-| 2.4 | Evaluation | - | Fail | Waiting for 2.3 |
+| 2.3 | Model Building| 04.06.2021 | Pass | Model has been built |
+| 2.4 | Evaluation | 04.06.2021 | Pass | Evaluation results passed into model |
 
 # 5. Item Pass Fail Criteria
 ## 5.1 Exit Criteria
