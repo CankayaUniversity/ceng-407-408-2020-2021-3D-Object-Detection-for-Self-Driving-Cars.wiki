@@ -4,7 +4,7 @@
 * [Software Requirement Specification(SRS)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-3D-Object-Detection-for-Self-Driving-Cars/wiki/Software-Requirement-Specification(SRS))
 * [Project Webpage](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-3D-Object-Detection-for-Self-Driving-Cars/wiki/Project-Webpage)
 * [Software Design Description(SDD)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-3D-Object-Detection-for-Self-Driving-Cars/wiki/Software-Design-Description(SDD))
-* [CENG 407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-3D-Object-Detection-for-Self-Driving-Cars/wiki/CENG-407-Project-Report)
+* [CENG 407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-3D-Object-Detection-for-Self-Driving-Cars/blob/main/documents/3DODSDC_Project_Report.pdf)
 * [Test Plan & Results](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-3D-Object-Detection-for-Self-Driving-Cars/wiki/Test-Plan-&-Results)
 * [LFS(Large File Storage)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-3D-Object-Detection-for-Self-Driving-Cars/wiki/LFS(Large-File-Storage))
 * [Installation Guideline](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-3D-Object-Detection-for-Self-Driving-Cars/wiki/Installation-Guideline)
