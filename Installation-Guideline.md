@@ -81,7 +81,6 @@ You can download pre-trained models in [google drive](https://drive.google.com/f
 
 ## 3D Visualizing (mayavi based)
 Please install followings:
-- [mayavi](https://github.com/enthought/mayavi#installation)
-- [Lyft dataset SDK](https://github.com/lyft/nuscenes-devkit/)
+- [mayavi](https://github.com/enthought/mayavi)
 
 ![snapshot](https://user-images.githubusercontent.com/31503875/119744748-52978b80-be95-11eb-9361-913a50b43883.png)
