@@ -12,3 +12,4 @@
 * [CENG 408 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-3D-Object-Detection-for-Self-Driving-Cars/wiki/CENG-408-Project-Report)
 * [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-3D-Object-Detection-for-Self-Driving-Cars/blob/main/documents/3DODSDC_Project_Poster.pdf)
 * [Project Demo](https://youtu.be/8OJa0gXH04w)
+* [CENG 408 Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-3D-Object-Detection-for-Self-Driving-Cars/blob/main/documents/3DODSDC_408_Project_Presentation.pdf)
